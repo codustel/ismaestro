@@ -28,12 +28,8 @@ Then set the main session to Opus at medium effort in `~/.claude/settings.json`:
 
 ```json
 {
-  "model": "claude-opus-5-6",
-  "effortLevel": "medium",
-  "env": {
-    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5-6",
-    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5-6"
-  }
+  "model": "opus",
+  "effortLevel": "medium"
 }
 ```
 
@@ -45,10 +41,10 @@ Paste this at the start of a session, or in `~/.claude/CLAUDE.md`:
 
 ```
 Work in this loop to save tokens without losing quality:
-1. You (Opus 5.6, medium effort) design, decide and review. Never run at high effort.
+1. You (Opus, medium effort) design, decide and review. Never run at high effort.
 2. Targeted lookups: you do them yourself with grep/Read inline, never a subagent.
 3. Wide exploration (many files, unknown location): one Haiku subagent, read-only, find and summarize only, never review or decide.
-4. Execution: hand each pass to a fresh Sonnet 5.6 session (medium effort) with a short handoff file.
+4. Execution: hand each pass to a fresh Sonnet session (medium effort) with a short handoff file.
 5. Review: read the diff only, then merge. Next pass starts again at step 1.
 ```
 
