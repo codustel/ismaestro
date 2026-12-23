@@ -1,11 +1,13 @@
 ---
 name: ismaestro
-description: Token-saving model orchestration for Claude Code. Opus (medium effort) designs, decides and reviews; Sonnet executes each pass in a fresh session; Haiku handles rare wide explorations; targeted lookups stay inline. Use at the start of any multi-step development task, when planning who does what, before spawning a subagent or a new session, or when the user asks to cut token usage without losing quality.
+description: Token-saving model orchestration for Claude Code. Opus 5.6 (medium effort) designs, decides and reviews; Sonnet 5.6 executes each pass in a fresh session; Haiku handles rare wide explorations; targeted lookups stay inline. Use at the start of any multi-step development task, when planning who does what, before spawning a subagent or a new session, or when the user asks to cut token usage without losing quality.
 ---
 
 # Ismaestro
 
 Run every development task as a loop. Each model does what it does best, at the lowest price that keeps quality.
+
+Models: Opus 5.6 (`opus`), Sonnet 5.6 (`sonnet`), Haiku 5.5 (`haiku`).
 
 ```
 1 Design (Opus, medium) → 2 Targeted search (Opus, inline grep) → 3 Wide exploration (Haiku, rare)
