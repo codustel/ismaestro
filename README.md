@@ -28,8 +28,12 @@ Then set the main session to Opus at medium effort in `~/.claude/settings.json`:
 
 ```json
 {
-  "model": "opus",
-  "effortLevel": "medium"
+  "model": "claude-opus-5-6",
+  "effortLevel": "medium",
+  "env": {
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5-6",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5-6"
+  }
 }
 ```
 
