@@ -7,8 +7,6 @@ description: Token-saving model orchestration for Claude Code. Opus (medium effo
 
 Run every development task as a loop. Each model does what it does best, at the lowest price that keeps quality.
 
-Always use the latest version of each model: call them by alias (`opus`, `sonnet`, `haiku`), never by a versioned model ID. Today that is Opus 5.6, Sonnet 5.6 and Haiku 5.5.
-
 ```
 1 Design (Opus, medium) → 2 Targeted search (Opus, inline grep) → 3 Wide exploration (Haiku, rare)
 → 4 Execution (Sonnet, fresh session) → 5 Review (Opus, diff only) → next pass
